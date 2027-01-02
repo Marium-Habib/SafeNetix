@@ -1,0 +1,70 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+safenetix-secrets/
+**/secrets/
+
+# Firebase service account credentials
+*service-account*.json
+firebase-adminsdk*.json
+
+# Android local configuration and signing keys
+local.properties
+*.jks
+*.keystore
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Android and Gradle generated files
+.gradle/
+**/build/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Database backups and dumps
+*.sql
+*.sqlite
+*.sqlite3
+
+# Backup and temporary files
+*.bak
+*.before-*
+*.tmp
+
+# Python build artifacts
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Firebase configuration - keep local
+**/google-services.json
+
+# Local test-data generation script
+Backend/create_test_data.py
+
+# Local FCM testing script
+Backend/test_fcm_notification.py
+# Local password verification utility
+Backend/verify_reset_password.py
+
+# Local email testing utility
+Backend/test_email.py
+
+# Local database initialization with dummy records
+Backend/app/init_db.py
